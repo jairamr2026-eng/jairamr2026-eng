@@ -88,8 +88,9 @@
 <summary><code>$ whoami --verbose</code> — <b>Click to toggle developer profile</b></summary>
 
 ```text
-user      : JAIRAM R (jairamr2026-eng)
-role      : Data Science Student @ VIT Vellore | Python & AI Builder
+user      : JAIRAM R (@jairamr2026-eng)
+role      : VIT First Year Student | Data Science, Python & AI Builder
+brand     : Tesla Web Development (TWD)
 philosophy: "Build, break, improve, and build again."
 portfolio : https://tesla-web-development01.onslate.in/
 ```
@@ -136,6 +137,7 @@ Building modern web applications using React, TypeScript, Tailwind CSS, Vite, Fa
 - [x] Launch interactive dark-mode portfolio ([`tesla-web-development01.onslate.in`](https://tesla-web-development01.onslate.in/))
 - [x] Deploy **Redline Quant** live terminal ([`redline-quant-1.onrender.com`](https://redline-quant-1.onrender.com/))
 - [x] Build **CarbonShield Companion** (`Power_House_AI-04`) sustainability portal
+- [x] Deploy **HEMA Portfolio** ([`hema-portfolio-henna.vercel.app`](https://hema-portfolio-henna.vercel.app))
 - [ ] Expand **Xendra** voice-AI workflows and wake-word automation
 - [ ] Ship more open-source quantitative research & AI tooling
 
@@ -202,10 +204,10 @@ Building modern web applications using React, TypeScript, Tailwind CSS, Vite, Fa
 
 <br/>
 
-<a href="https://github.com/jairam200926-gif/REDLINE-QUANT-"><img src="https://img.shields.io/github/stars/jairam200926-gif/REDLINE-QUANT-?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
-<a href="https://github.com/jairam200926-gif/REDLINE-QUANT-"><img src="https://img.shields.io/github/last-commit/jairam200926-gif/REDLINE-QUANT-?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
+<a href="https://github.com/jairamr2026-eng/REDLINE-QUANT-"><img src="https://img.shields.io/github/stars/jairamr2026-eng/REDLINE-QUANT-?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
+<a href="https://github.com/jairamr2026-eng/REDLINE-QUANT-"><img src="https://img.shields.io/github/last-commit/jairamr2026-eng/REDLINE-QUANT-?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
 <a href="https://redline-quant-1.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-Render-FF3030?style=flat-square&logo=render&logoColor=white&labelColor=0D0D0D"/></a>
-<a href="https://github.com/jairam200926-gif/REDLINE-QUANT-"><img src="https://img.shields.io/badge/Source-GitHub-0D0D0D?style=flat-square&logo=github&logoColor=FF3030"/></a>
+<a href="https://github.com/jairamr2026-eng/REDLINE-QUANT-"><img src="https://img.shields.io/badge/Source-GitHub-0D0D0D?style=flat-square&logo=github&logoColor=FF3030"/></a>
 
 - **What it is**: Educational quantitative trading platform featuring a backtest terminal, strategy lab, and live TradingView integration for Indian and US markets.
 - **Capabilities**: Candlestick charts, 20/50 SMA & RSI analysis, volume metrics, historical market data, and Excel report export (`Python • Pandas • yFinance • Streamlit • FastAPI`).
@@ -227,12 +229,27 @@ Building modern web applications using React, TypeScript, Tailwind CSS, Vite, Fa
 </details>
 
 <details>
+<summary><b>🎨 HEMA_PORTFOLIO — TypeScript Web Portfolio</b></summary>
+
+<br/>
+
+<a href="https://github.com/jairamr2026-eng/HEMA_PORTFOLIO"><img src="https://img.shields.io/github/stars/jairamr2026-eng/HEMA_PORTFOLIO?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
+<a href="https://github.com/jairamr2026-eng/HEMA_PORTFOLIO"><img src="https://img.shields.io/github/last-commit/jairamr2026-eng/HEMA_PORTFOLIO?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
+<a href="https://hema-portfolio-henna.vercel.app"><img src="https://img.shields.io/badge/Live_Site-Vercel-FF3030?style=flat-square&logo=vercel&logoColor=white&labelColor=0D0D0D"/></a>
+<a href="https://github.com/jairamr2026-eng/HEMA_PORTFOLIO"><img src="https://img.shields.io/badge/Source-GitHub-0D0D0D?style=flat-square&logo=github&logoColor=FF3030"/></a>
+
+- **What it is**: Deployed TypeScript web portfolio project hosted on Vercel (`https://hema-portfolio-henna.vercel.app`).
+
+</details>
+
+<details>
 <summary><b>💻 daVinci — Open-Source Terminal Multiplexer for Research & Harnesses</b></summary>
 
 <br/>
 
 <a href="https://github.com/aaravbangsmetal/daVinci"><img src="https://img.shields.io/github/stars/aaravbangsmetal/daVinci?style=flat-square&color=FF3030&labelColor=0D0D0D"/></a>
-<a href="https://github.com/aaravbangsmetal/daVinci"><img src="https://img.shields.io/badge/Explore-daVinci%20Open%20Source-FF3030?style=flat-square&logo=github&logoColor=white&labelColor=0D0D0D"/></a>
+<a href="https://github.com/jairamr2026-eng/daVinci"><img src="https://img.shields.io/badge/Fork-jairamr2026--eng%2FdaVinci-0D0D0D?style=flat-square&logo=github&logoColor=FF3030"/></a>
+<a href="https://github.com/aaravbangsmetal/daVinci"><img src="https://img.shields.io/badge/Upstream-aaravbangsmetal%2FdaVinci-FF3030?style=flat-square&logo=github&logoColor=white&labelColor=0D0D0D"/></a>
 
 - **What it is**: Terminal multiplexer designed for research workflows and harnesses (Swift).
 
@@ -251,15 +268,17 @@ flowchart LR
     DEV["⚡ JAIRAM R (GitHub)"] --> TWD["🌐 Tesla Web Development"]
     DEV --> QUANT["📈 REDLINE-QUANT-"]
     DEV --> PHAI["🌱 CarbonShield AI"]
+    DEV --> HEMA["🎨 HEMA_PORTFOLIO"]
     DEV --> DAV["💻 daVinci Multiplexer"]
     TWD --> GIG["🛡️ GigShield"]
     TWD --> XEN["🎙️ Xendra Voice AI"]
 
     click DEV "https://github.com/jairamr2026-eng" "Visit GitHub Profile"
     click TWD "https://tesla-web-development01.onslate.in/" "Open Live TWD Portfolio"
-    click QUANT "https://redline-quant-1.onrender.com/" "Open Redline Quant Live Demo"
+    click QUANT "https://github.com/jairamr2026-eng/REDLINE-QUANT-" "Open REDLINE-QUANT- Repo"
     click PHAI "https://github.com/jairamr2026-eng/Power_House_AI-04" "Open Power_House_AI-04 Repo"
-    click DAV "https://github.com/aaravbangsmetal/daVinci" "Open daVinci Repo"
+    click HEMA "https://hema-portfolio-henna.vercel.app" "Open HEMA Portfolio"
+    click DAV "https://github.com/jairamr2026-eng/daVinci" "Open daVinci Repo"
 ```
 
 ---
@@ -321,6 +340,10 @@ flowchart LR
 </div>
 
 </details>
+
+---
+
+<a id="connect"></a>
 ## 🤝 Connect With Me
 
 <div align="center">
