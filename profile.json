@@ -1,0 +1,96 @@
+{
+  "username": "jairamr2026-eng",
+  "display_name": "AJ0014",
+  "wall_sign": "AJ0014",
+  "bio": "VIT First Year Student",
+  "role": "Frontend & Full-Stack Web Developer",
+  "location": "India",
+  "website": "https://tesla-web-development01.onslate.in/",
+  "website_label": "tesla-web-development01.onslate.in",
+  "status_text": "BUILDING",
+  "tagline": "Building interactive web experiences, one commit at a time.",
+  "accent_dark": "#34d399",
+  "accent_light": "#059669",
+  "secondary_dark": "#38bdf8",
+  "secondary_light": "#0284c7",
+  "socials": {
+    "github": "https://github.com/jairamr2026-eng",
+    "website": "https://tesla-web-development01.onslate.in/",
+    "linkedin": "",
+    "email": ""
+  },
+  "stats": {
+    "repos": 4,
+    "stars": 1,
+    "followers": 0,
+    "contributions": 51,
+    "commits": 29,
+    "pull_requests": 15,
+    "current_streak": 1,
+    "best_streak": 3,
+    "active_days": 12
+  },
+  "languages": [
+    { "name": "JavaScript", "pct": 56.0, "color": "#f7df1e" },
+    { "name": "TypeScript", "pct": 40.0, "color": "#3178c6" },
+    { "name": "CSS", "pct": 4.0, "color": "#38bdf8" },
+    { "name": "HTML", "pct": 0.4, "color": "#e34c26" }
+  ],
+  "toolbox": [
+    "JavaScript",
+    "TypeScript",
+    "HTML5",
+    "CSS3",
+    "Git & GitHub",
+    "Web Dev",
+    "UI Design"
+  ],
+  "monitor_lines": [
+    "> git status --short",
+    "M  src/components/Hero.tsx",
+    "M  src/styles/theme.css",
+    "+  HEMA_PORTFOLIO · active",
+    "> git log -n 4 --oneline",
+    "a8f31c2 feat: responsive nav",
+    "7c19e04 style: dark/light mode",
+    "4d92b10 feat: hero layout",
+    "2e04a81 init: profile studio",
+    "> npm run build",
+    "OK built in 1.42s (0 errors)",
+    "> status: online · shipping"
+  ],
+  "featured_projects": [
+    {
+      "name": "jairamr2026-eng",
+      "tag": "PROFILE",
+      "description": "Self-hosted Pixel Studio profile README with dark & light SVGs.",
+      "language": "TypeScript",
+      "lang_color": "#3178c6",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/jairamr2026-eng/jairamr2026-eng"
+    },
+    {
+      "name": "Tesla Website Dev",
+      "tag": "LIVE WEB",
+      "description": "Frontend web development showcase hosted live on onslate.in.",
+      "language": "JavaScript",
+      "lang_color": "#f7df1e",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://tesla-web-development01.onslate.in/"
+    },
+    {
+      "name": "HEMA_PORTFOLIO",
+      "tag": "ACTIVE BUILD",
+      "description": "Modern portfolio web project currently in active development.",
+      "language": "CSS",
+      "lang_color": "#38bdf8",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/jairamr2026-eng"
+    }
+  ],
+  "heatmap_source": "preview",
+  "calendar_days": []
+}

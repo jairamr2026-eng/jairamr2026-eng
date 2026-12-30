@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="198" viewBox="0 0 860 198" role="img" aria-label="WHOAMI terminal card for jairamr2026-eng">
+  <style>
+    .cursor { animation: curBlink 1.1s steps(2, start) infinite; }
+    .dot-live { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes curBlink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .4; } }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="197" rx="14" fill="#0f1623" stroke="#1e2a3d" stroke-width="1"/>
+  <!-- Titlebar -->
+  <path d="M1 14 Q1 1 14 1 H846 Q859 1 859 14 V40 H1 Z" fill="#111927"/>
+  <line x1="1" y1="40" x2="859" y2="40" stroke="#1e2a3d" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5" fill="#fb7185"/>
+  <circle cx="38" cy="20" r="5" fill="#fbbf24"/>
+  <circle cx="54" cy="20" r="5" fill="#34d399"/>
+  <text x="74" y="24" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="11.5" fill="#8b9bb0">jairamr2026-eng@github: ~/whoami</text>
+
+  <!-- Right Status Pill -->
+  <rect x="738" y="9" width="102" height="22" rx="11" fill="#0e2e26" stroke="#34d399" stroke-width="0.9" opacity="0.95"/>
+  <circle cx="752" cy="20" r="3.5" fill="#34d399" class="dot-live"/>
+  <text x="762" y="24" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="10.5" font-weight="700" fill="#34d399">BUILDING</text>
+
+  <!-- Left accent rail -->
+  <rect x="1" y="40" width="3" height="144" fill="#34d399" opacity="0.75"/>
+
+  <!-- Terminal Rows -->
+  <text x="26" y="76" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#8b9bb0">$</text><text x="42" y="76" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="600" fill="#34d399">whoami</text><text x="132" y="76" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#5c6d84">→</text><text x="154" y="76" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#34d399">AJ0014 — VIT First Year Student · India</text><text x="26" y="102" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#8b9bb0">$</text><text x="42" y="102" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="600" fill="#34d399">role</text><text x="132" y="102" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#5c6d84">→</text><text x="154" y="102" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#38bdf8">Frontend &amp; Full-Stack Web Developer</text><text x="26" y="128" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#8b9bb0">$</text><text x="42" y="128" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="600" fill="#34d399">building</text><text x="132" y="128" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#5c6d84">→</text><text x="154" y="128" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#e6edf3">HEMA_PORTFOLIO · tesla-web-development01.onslate.in</text><text x="26" y="154" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#8b9bb0">$</text><text x="42" y="154" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" font-weight="600" fill="#34d399">mission</text><text x="132" y="154" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#5c6d84">→</text><text x="154" y="154" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#e6edf3">Building interactive web experiences, one commit at a time.</text>
+
+  <!-- Blinking prompt -->
+  <text x="26" y="180" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="12.5" fill="#8b9bb0">$</text>
+  <rect x="42" y="168" width="9" height="14" rx="1.5" fill="#34d399" class="cursor"/>
+  <text x="836" y="180" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Courier New',monospace" font-size="10" fill="#5c6d84">&gt; WHOAMI · UTF-8</text>
+</svg>
