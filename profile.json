@@ -98,7 +98,7 @@
     "forks": 1,
     "followers": 0,
     "contributions": 58,
-    "current_streak": 2,
+    "current_streak": 0,
     "best_streak": 3,
     "active_days": 13,
     "peak_count": 25,
@@ -1663,6 +1663,10 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0
     }
   ]
